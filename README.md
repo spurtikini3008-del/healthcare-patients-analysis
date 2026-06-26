@@ -3,7 +3,7 @@ Healthcare Analysis Project
 Overview
 This project analyzes 984 hospital patient records to study patient outcomes, treatment cost, readmission rates, and demographics using PostgreSQL and Power BI.
 
-Tools Used
+Tools Used-
 PostgreSQL (SQL analysis)
 Power BI (Dashboard)
 
